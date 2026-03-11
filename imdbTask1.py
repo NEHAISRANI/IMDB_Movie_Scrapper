@@ -5,10 +5,11 @@ from bs4 import BeautifulSoup
 # pprint used for makes our code beautiful. 
 from pprint import pprint
 
-url=" https://www.imdb.com/india/top-rated-indian-movies/" #get the data from imdb api
+url="https://www.imdb.com/india/top-rated-indian-movies/" #get the data from imdb api
 
-res=requests.get(url)
+res = requests.get(url)
 
+res = requests.get(url)
 soup=BeautifulSoup(res.text,"html.parser")#parser is convert the data html and xml
 # pprint(soup)
 
@@ -40,3 +41,7 @@ def scrape_top_list(trs):
 	return (movies_list)
 moviesInfo=(scrape_top_list(tr_data))
 # print(moviesInfo)
+
+
+
+
